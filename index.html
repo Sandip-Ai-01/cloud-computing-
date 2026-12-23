@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Computing Quiz | AIML, EC & IoT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="tag">AIML • EC • IoT</div>
+      <h1>Cloud Computing Challenge</h1>
+      <p>50 MCQs | Beginner to Intermediate | Practice Test</p>
+    </header>
+
+    <section class="panel instructions">
+      <div class="stats">
+        <div><span id="totalCount">50</span><small>Total Questions</small></div>
+        <div><span id="answeredCount">0</span><small>Attempted</small></div>
+        <div><span id="timer">00:00</span><small>Time Taken</small></div>
+      </div>
+      <div class="student-details">
+        <label>Student Name<input id="studentName" type="text" placeholder="Enter your full name" required></label>
+        <label>Branch<select id="studentBranch" required>
+          <option value="">Select your branch</option>
+          <option>AIML</option><option>EC</option><option>IoT</option><option>CSE</option><option>Other</option>
+        </select></label>
+      </div>
+      <p><strong>Instructions:</strong> Select one correct option for each question. Options are shuffled automatically. Click <b>Submit Test</b> to see your score and explanations.</p>
+      <div class="progress"><div id="progressBar"></div></div>
+    </section>
+
+    <form id="quizForm">
+      <div id="questions"></div>
+      <div class="actions">
+        <button type="button" class="secondary" id="resetBtn">Reset Test</button>
+        <button type="submit" class="primary">Submit Test</button>
+      </div>
+    </form>
+
+    <section id="result" class="panel result hidden" aria-live="polite"></section>
+    <footer>Made for classroom practice • Cloud Computing Fundamentals</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
